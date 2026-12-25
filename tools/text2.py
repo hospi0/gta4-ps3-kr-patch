@@ -33,6 +33,12 @@ s = lambda v: v.encode('latin-1').decode('cp1252', 'replace') if any('\x80' <= c
 latin = lambda v: all(ord(c) < 127 or 0x8000 <= ord(c) < 0x807f for c in v)
 
 
+def nogray(v):
+    """대사의 회색(~c~, 북미판의 고향 말 표시)을 뺀다 — 일본판에는 없는 색이다(하스피 12-26)"""
+    v = re.sub(r'(?<= )~c~ +|~c~', '', v); v = re.sub(r'(~[nzx]~) +', r'\1', v).strip(' ')
+    return v if re.search('~[rybgpwolh]~', v) else re.sub('(?<= )~s~ +|~s~', '', v).strip(' ')      # 닫을 색이 없어진 ~s~ 도 뺀다
+
+
 def units():
     T, own = {}, {}
     for l in open(os.path.join(ROOT, 'trans', 'units.tsv'), encoding='utf-8'):
@@ -86,6 +92,7 @@ def make(n, U=None, log=None):
                 elif v.startswith('LEGAL'): v = T[int(v[5:])].replace('2007-2008', '2007-2010', 1).replace('\\n', '\n')
             elif all(ord(c) < 32 + 140 or 0x8000 <= ord(c) < 0x807f for c in jp): v, w = RAW + jp, '일본판 기호 그대로'
             else: v, w = None, '못 채움'; left.append((t, h, jp))
+            if v is not None and '~c~' in v: v = nogray(v); st['회색 뺌'] += 1
             st[w] += 1
             if v is not None: e[h] = v
             if log is not None: log.append((n, t, h, w, v))
