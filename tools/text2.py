@@ -25,6 +25,10 @@ def joaat(v):
     h = (h + (h << 3)) & 0xffffffff; h ^= h >> 11; return (h + (h << 15)) & 0xffffffff
 TABS = {joaat('MH_' + v) for v in ('AUD', 'BRI', 'CON', 'DIS', 'GAM', 'MAP', 'SAV', 'STA')}
 latin_only = lambda t, h: t.upper().startswith('CREDIT') or (t.upper() == 'MAIN' and h in TABS)
+# 같은 영문이라도 자리마다 뜻이 다른 줄 — 일본판 문구로 용도를 확인했다
+KEY = {('MAIN', 0x965215ec): '경찰', ('MAIN', 0x9c1cc48d): '높음', ('MAIN', 0xd4f738df): '낮음', ('MAIN', 0x7c33e374): '추방', ('MAIN', 0xd6e57f1d): '줍기',
+       ('MAIN', 0x5ba38aa3): '발신자 모름', ('EMAILBK', 0x6309d982): '장소', ('MAFYA', 0x5f2001ea): '종료 조건', ('LOVEMTM', 0x9ea125a3): '큰 체격',
+       ('LCPDAE', 0xe97f25cf): '브리지스', ('LCPDFJ', 0x148b93ab): '그린', ('LCPDFJ', 0x1aa8affd): '폭스', ('LCPDKO', 0xc2f2884c): '로', ('MAIN', 0xfa716782): '무기 배달'}
 s = lambda v: v.encode('latin-1').decode('cp1252', 'replace') if any('\x80' <= c < '\xa0' for c in v) else v
 latin = lambda v: all(ord(c) < 127 or 0x8000 <= ord(c) < 0x807f for c in v)
 
@@ -66,6 +70,8 @@ def make(n, U=None, log=None):
                 i = own.get(('IV', t.lower(), h))
                 if i is not None and a is not None and nz(T[i]) != nz(a.replace('\n', '\\n')): i = None
             if latin_only(t, h): v, w = RAW + jp, '영문 전용 글꼴(일본판 그대로)'
+            elif latin(jp) and not (a or '').startswith('~z~'): v, w = RAW + jp, '일본판이 영어인 화면 문구'      # 임무·차량·경주·방송 이름 등. 영문 전용 글꼴로 찍는 자리가 섞여 있어 전부 영어로 둔다(하스피 12-26)
+            elif (t.upper(), h) in KEY: v, w = KEY[t.upper(), h], '번역(자리별)'
             elif n == 'ELC' and t == 'MAIN' and h in X['ELC']: v, w = X['ELC'][h], '번역'
             elif i in K: v, w = K[i].replace('\\n', '\n'), '번역'
             elif n != 'IV' and a is not None and a.replace('\n', '\\n') in same: v, w = same[a.replace('\n', '\\n')].replace('\\n', '\n'), '번역(본편과 같은 글)'
