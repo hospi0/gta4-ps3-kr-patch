@@ -7,7 +7,7 @@ r"""새 번역(trans/)을 일본판 GXT 열쇠에 싣는다 — 번역 안 된 �
 import glob, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import gxt, rpf2, paths, charmap
-US = r"F:\hospi\roms\ps3 roms\Grand Theft Auto IV & Episodes from Liberty City (USA, Asia) (En,Fr,De,Es,It).dec\PS3_GAME\USRDIR"
+US = os.path.join(ROOT, 'work', 'us')      # 북미판 rpf 네 개(tools/us_src.py 가 ISO 에서 뽑는다)
 ARC = {'IV': ('IV/common.rpf', 'text/'), 'ELC': ('ELC/common.rpf', 'text/'),
        'TLAD': ('ELC/DLC1/DLC.rpf', 'common/text/'), 'TBOGT': ('ELC/DLC2/DLC.rpf', 'common/text/')}
 KIND = {'IV': 'IV', 'ELC': 'ELC', 'TLAD': 'ELC', 'TBOGT': 'ELC'}
@@ -17,6 +17,14 @@ PLAIN.update({'Player %d' % i: '플레이어 %d' % i for i in range(1, 5)}); PLA
 PLAIN.update({'Enemy %d' % i: '적 %d' % i for i in range(1, 7)})
 for _o in ('st', 'nd', 'rd', 'th'): PLAIN['~a~ Joint ~1~' + _o] = '~a~ 공동 ~1~위'; PLAIN['Joint ~1~' + _o] = '공동 ~1~위'
 RAW = '\ue000'      # 이 표시로 시작하는 값은 일본판 코드 그대로 쓴다
+# 영문 전용 글꼴로 찍는 줄 — 한글을 넣으면 깨진다. 일본판·옛 이식판도 영어로 둔 자리라 일본판 값 그대로 쓴다.
+#   일시정지 메뉴 위쪽 탭 제목 8개(글꼴 0번), 제작진 명단 표 전체(글꼴 4번, 명단은 원래 번역하지 않는다)
+def joaat(v):
+    h = 0
+    for c in v.lower().encode(): h = (h + c) & 0xffffffff; h = (h + (h << 10)) & 0xffffffff; h ^= h >> 6
+    h = (h + (h << 3)) & 0xffffffff; h ^= h >> 11; return (h + (h << 15)) & 0xffffffff
+TABS = {joaat('MH_' + v) for v in ('AUD', 'BRI', 'CON', 'DIS', 'GAM', 'MAP', 'SAV', 'STA')}
+latin_only = lambda t, h: t.upper().startswith('CREDIT') or (t.upper() == 'MAIN' and h in TABS)
 s = lambda v: v.encode('latin-1').decode('cp1252', 'replace') if any('\x80' <= c < '\xa0' for c in v) else v
 latin = lambda v: all(ord(c) < 127 or 0x8000 <= ord(c) < 0x807f for c in v)
 
@@ -57,7 +65,8 @@ def make(n, U=None, log=None):
             if n == 'ELC' and i is None:
                 i = own.get(('IV', t.lower(), h))
                 if i is not None and a is not None and nz(T[i]) != nz(a.replace('\n', '\\n')): i = None
-            if n == 'ELC' and t == 'MAIN' and h in X['ELC']: v, w = X['ELC'][h], '번역'
+            if latin_only(t, h): v, w = RAW + jp, '영문 전용 글꼴(일본판 그대로)'
+            elif n == 'ELC' and t == 'MAIN' and h in X['ELC']: v, w = X['ELC'][h], '번역'
             elif i in K: v, w = K[i].replace('\\n', '\n'), '번역'
             elif n != 'IV' and a is not None and a.replace('\n', '\\n') in same: v, w = same[a.replace('\n', '\\n')].replace('\\n', '\n'), '번역(본편과 같은 글)'
             elif i is not None and a is not None: v, w = a, '영어'

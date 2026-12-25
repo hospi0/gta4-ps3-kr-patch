@@ -6,12 +6,13 @@ r"""새 한글판 조립 — 원본(SRC)에서 읽어 work/out 에 만들고 되
 """
 import hashlib, os, shutil, struct, sys, zlib
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import atlas, charmap, font2, gxt, paths, rpf2, text2
+import atlas, charmap, font2, gxt, launcher, paths, rpf2, text2
 OUT = os.path.join(ROOT, 'work', 'out')
 RPF = ['IV/common.rpf', 'IV/ps3.rpf', 'ELC/common.rpf', 'ELC/ps3.rpf', 'ELC/DLC1/DLC.rpf', 'ELC/DLC2/DLC.rpf']
 LOOSE = list(text2.LOOSE)
 KEEP = ['IV/update/data/FONTS_JAPAN.DAT']      # 일본판 원본 그대로(옛 이식판이 고친 것을 되돌린다)
-FILES = RPF + LOOSE + KEEP
+EBOOT = 'EBOOT.BIN'      # 시작 화면 안내문 그림(launcher.py)
+FILES = RPF + LOOSE + KEEP + [EBOOT]
 out = lambda r: os.path.join(OUT, *r.split('/'))
 md5 = lambda p: hashlib.md5(open(p, 'rb').read()).hexdigest().upper()
 
@@ -46,6 +47,8 @@ def build():
         open(out(r), 'wb').write(gxt.build(E)); assert gxt.parse(out(r)) == E, r
     for r in KEEP:
         os.makedirs(os.path.dirname(out(r)), exist_ok=True); shutil.copyfile(paths.src(r), out(r))
+    launcher.main(); shutil.copyfile(os.path.join(launcher.E, 'EBOOT_kr.BIN'), out(EBOOT)); a, b = open(paths.src(EBOOT), 'rb').read(), open(out(EBOOT), 'rb').read()
+    assert len(a) == len(b) and all(any(o + 0x980 + 128 <= i < o + 0x980 + 128 + w * h // 2 for o, w, h, _ in launcher.JOB) for i in range(len(a)) if a[i] != b[i]); print(EBOOT, '바뀐 바이트', sum(x != y for x, y in zip(a, b)))
     return want
 
 
