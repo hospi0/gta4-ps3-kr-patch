@@ -1,0 +1,135 @@
+43546 등급 A
+43547 등급 B
+43548 등급 C
+43549 등급 D
+43550 등급 E
+43551 등급 F
+43552 관중을 내 편으로 만들려면 LB를 눌러 멋을 부리거나 반격을 해 보세요.
+43553 관중이 내 편이 되면 위기에서 도움을 받을 수 있습니다.
+43554 새로운 도전자가 나옵니다
+43555 새로운 도전자들이 나옵니다
+43556 관중이 열광합니다!!!!!
+43557 파이트 클럽 ~n~ ~n~ 덤벼드는 자는 누구든 때려눕히는 것이 목표입니다.~n~ ~n~ 갈수록 어려워지는 7개 등급이 있습니다. 모조리 작살내고 꼭대기에 오르세요.
+43558 싸움이 끝났습니다. 다음 등급으로 올라갔습니다.
+43559 최고 등급
+43560 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복을 샀습니다.
+43561 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복 $300
+43562 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~발사기용 로켓 $3500
+43563 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~로켓 발사기 $10000
+43564 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~발사기용 유탄 $700
+43565 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기 $7000
+43566 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총 탄약 8발 $25
+43567 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총 $3500
+43568 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm 탄약 17발 $15
+43569 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm $500
+43570 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄 $700
+43571 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약 2발 $5
+43572 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총 $600
+43573 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총을 샀습니다.
+43574 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총 탄약을 ~1~발 샀습니다.
+43575 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~로켓 발사기를 샀습니다.
+43576 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~로켓을 ~1~발 샀습니다.
+43577 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기를 샀습니다.
+43578 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄을 ~1~발 샀습니다.
+43579 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총을 샀습니다.
+43580 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총 탄약을 ~1~발 샀습니다.
+43581 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm를 샀습니다.
+43582 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm 탄약을 ~1~발 샀습니다.
+43583 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄을 샀습니다.
+43584 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄을 ~1~개 샀습니다.
+43585 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총을 샀습니다.
+43586 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총 탄약을 ~1~발 샀습니다.
+43587 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~로켓 발사기 $10000
+43588 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~유탄 발사기 $7000
+43589 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~돌격 산탄총 $3500
+43590 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~자동 9mm $500
+43591 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~파이프 폭탄 $700
+43592 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~총열 자른 산탄총 $600
+43593 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총 탄약 10발 $100
+43594 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~전투 산탄총 $1500
+43595 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총 $1500
+43596 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총을 챙겼습니다.
+43597 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm를 챙겼습니다.
+43598 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG를 챙겼습니다.
+43599 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~돌격소총
+43600 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm 탄약 17발
+43601 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄을 ~1~개 챙겼습니다.
+43602 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총
+43603 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~카빈 소총
+43604 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~마이크로 SMG
+43605 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~로켓 발사기
+43606 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~수류탄
+43607 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~발사기용 유탄
+43608 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~SMG
+43609 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄을 챙겼습니다.
+43610 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm 탄약을 ~1~발 챙겼습니다.
+43611 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~전투 산탄총
+43612 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~화염병
+43613 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~r~그 탄약은 더 들 수 없습니다.
+43614 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총
+43615 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~화염병
+43616 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~돌격 산탄총
+43617 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복을 챙겼습니다.
+43618 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~로켓 발사기를 챙겼습니다.
+43619 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~화염병을 ~1~병 챙겼습니다.
+43620 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총 탄약 10발
+43621 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총
+43622 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총을 챙겼습니다.
+43623 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기를 챙겼습니다.
+43624 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~9mm 권총
+43625 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~칼
+43626 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~산탄총
+43627 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총을 챙겼습니다.
+43628 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄
+43629 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~발사기용 로켓
+43630 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복
+43631 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총 탄약을 ~1~발 챙겼습니다.
+43632 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~저격소총
+43633 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~칼
+43634 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~로켓 발사기
+43635 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄을 ~1~개 챙겼습니다.
+43636 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총
+43637 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총 탄약 30발
+43638 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총 탄약을 ~1~발 챙겼습니다.
+43639 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~총열 자른 산탄총
+43640 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~SMG 탄약을 ~1~발 챙겼습니다.
+43641 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~파이프 폭탄
+43642 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총 탄약을 ~1~발 챙겼습니다.
+43643 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총 탄약을 ~1~발 챙겼습니다.
+43644 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~SMG 탄약 30발
+43645 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총
+43646 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG 탄약 50발
+43647 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~총열 자른 산탄총
+43648 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총 탄약을 ~1~발 챙겼습니다.
+43649 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~로켓을 ~1~발 챙겼습니다.
+43650 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~파이프 폭탄
+43651 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총 탄약 17발
+43652 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총을 챙겼습니다.
+43653 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~SMG
+43654 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총 탄약 10발
+43655 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG 탄약을 ~1~발 챙겼습니다.
+43656 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기
+43657 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄을 챙겼습니다.
+43658 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~자동 9mm
+43659 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~r~이미 칼을 갖고 있습니다.
+43660 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총
+43661 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~칼을 챙겼습니다.
+43662 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG
+43663 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~화염병을 챙겼습니다.
+43664 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총 탄약 8발
+43665 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약 2발
+43666 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약 8발
+43667 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~r~이미 온전한 방탄복을 입고 있습니다.
+43668 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~SMG를 챙겼습니다.
+43669 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~유탄 발사기
+43670 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~전투 산탄총을 챙겼습니다.
+43671 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~유탄을 ~1~발 챙겼습니다.
+43672 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 산탄총을 챙겼습니다.
+43673 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~자동 9mm
+43674 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총을 챙겼습니다.
+43675 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총
+43676 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총 탄약을 ~1~발 챙겼습니다.
+43677 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총을 챙겼습니다.
+43678 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약을 ~1~발 챙겼습니다.
+43679 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총 탄약 30발
+43680 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 챙기기~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총 탄약을 ~1~발 챙겼습니다.

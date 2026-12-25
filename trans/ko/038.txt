@@ -1,0 +1,348 @@
+14485 화면에 보이는 별의 수가 수배 단계입니다. 수배되면 경찰이 체포하러 옵니다.
+14486 빨강과 파랑으로 깜빡이는 구역이 경찰의 수색 범위입니다. 경찰은 빨강과 파랑으로 깜빡이는 아이콘으로 표시됩니다.
+14487 수배를 따돌리려면 깜빡이는 구역에서 벗어나세요.
+14488 차를 바꾸거나 골목과 샛길로 달리면 경찰이 알아볼 가능성이 줄어듭니다.
+14489 저런 건 다시 못 칠해 주겠대.
+14490 이 색이면 놈들이 못 찾을 거야.
+14491 돈 생기면 다시 와.
+14492 색 좋네.
+14493 새거나 다름없어.
+14494 이번 건 공짜야.
+14495 마지막 목숨입니다.
+14496 목숨이 두 개 남았습니다.
+14497 목숨이 세 개 남았습니다.
+14498 목숨이 네 개 남았습니다.
+14499 시간대
+14500 무작위
+14501 아침
+14502 한낮
+14503 저녁
+14504 자정
+14505 체포된 횟수
+14506 저장한 횟수
+14507 명차 수출 완료 횟수
+14508 중독 단계
+14509 가장 좋아하는 라디오 방송
+14510 가장 싫어하는 방송
+14511 가장 좋아하는 탈것
+14512 가장 좋아하는 차
+14513 가장 좋아하는 오토바이
+14514 가장 좋아하는 보트
+14515 가장 좋아하는 헬리콥터
+14516 이동 거리(마일)
+14517 플레이어 이미지
+14518 가장 좋아하는 차 색
+14519 차량 최고 속도
+14520 가장 좋아하는 놀이
+14521 니코와 로만의 단골 장소
+14522 니코와 제이콥의 단골 장소
+14523 니코와 브루시의 단골 장소
+14524 니코와 드웨인의 단골 장소
+14525 니코와 패키의 단골 장소
+14526 가장 좋아하는 가게
+14527 가장 좋아하는 웹사이트
+14528 작동하려면 닿으세요.
+14529 작동하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+14530 나가려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+14531 핫도그를 사려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+14532 버거를 사려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+14533 땅콩을 사려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+14534 교통량
+14535 주차 차량
+14536 내 전화 안 받더라. 젠장, 병원에서 누가 좀 데려다줘야 했는데. 드웨인은 아픈 몸을 끌고 집까지 걸어갔어. 빌어먹을.
+14537 네가 내 편인 줄 알았는데. 드웨인은 같이 놀아 줄 사람이 너밖에 없어서 병원에서 혼자 걸어와야 했어. 젠장.
+14538 늙은 드웨인은 병원에서 집까지 혼자 걸어갔어. 근데 화난 건 아냐. 내가 화났다고 생각해서 전화 안 하고 그러지는 마.
+14539 니코, 병원에서 집까지 혼자 걸어왔어. 네가 중간에 태워 줄까 봐 계속 두리번거렸지. 내가 길을 잘못 들었던 거면 미안하다.
+14540 어이, 집까지 혼자 걸어왔어. 안 데리러 온 네가 맞는지도 몰라. 아프면 어떻게 되는지 배운 거지. 나중에 보자.
+14541 니코. 널 놓쳤나 보다. 늙은 드웨인이 또 딴생각에 빠져서 그냥 가 버린 거겠지. 미안하다. 전화해...
+14542 요. 이놈의 세상은 늘 날 처지게 해. 출소하고 나니까 다 예전 같지 않아. 보러 와. 네 도움이 필요해...
+14543 니코. 우리 만나기로 한 줄 알았는데. 내가 날짜를 헷갈렸나 봐. 숫자 같은 거엔 약하거든.
+14544 젠장. 웃긴 일이 있었어. 우리 약속이 있는 줄 알았거든. 내가 헷갈렸나 봐. 내 잘못이야.
+14545 니코, 젠장. 안 올 거면 전화 좀 해 줄래? 놀러 나간다고 잔뜩 들떠 있었거든. 고맙다
+14546 네 인생에 이래라저래라 하긴 싫은데, 안 올 거면 형제한테 말은 해 줘.
+14547 니코, 같이 노니까 얼마나 좋은지 몰라. 감방 동기랑도 이렇게 친하진 않았어. 도움이 필요하면, 아직 드웨인한테 빚진 애들이 몇 있어. 도와주라고 보내 줄게.
+14548 우리 애들이 필요하면 말만 해, 알았지?
+14549 요, 누구 두들겨 팰 일 있으면 말해. 애들 보내 줄게.
+14550 니코, 넌 이 형제한테 잘해 줬어. 우리 애들 도움이 필요하면 알려 줘.
+14551 젠장. 너도 전화 안 하고 딴 사람도 안 해. 진짜 외로워지고 있어. 플레이보이 대신 날 쏠 걸 그랬는지도 모르겠다...
+14552 빌어먹을. 가서 죽어 버리기라도 했어? 전화해, 같이 놀자.
+14553 요, 니코. 내가 뭘 잘못해서 우리 사이가 틀어진 건 아니면 좋겠다. 연락해, 뭐라도 하자.
+14554 어디 있어? 소식이 없네. 징역 살아? 안에서 같이 놀게 나도 잡혀 들어갈까? 전화해.
+14555 병원에 데리러 온다고 하고선 안 왔더라. 별일 없으면 좋겠다. 걱정할 뻔했는데, 넌 네 몸 챙길 줄 아니까. 드웨인
+14556 요, 병원에 안 왔더라. 무슨 일 있었어? 누구 좀 패 줄까?
+14557 어디 있었어. 아픈 것만으로도 걱정이 태산인데 너까지 곤란한 줄 알고 걱정해야겠어?
+14558 내가 헷갈려서 병원에서 널 기다렸네. 젠장, 드웨인은 가끔 참 멍청해.
+14559 요. 날 두고 갔더라. 젠장. 내가 뭘 했길래? 내가 겁준 건 아니지? 나처럼 오래 살다 나오면 그 여자들 쳐다보는 것도 힘들어. 곧 또 놀자.
+14560 드웨인이 또 헷갈려서 신사 클럽에 남아 있었어. 넌 괜찮으면 좋겠다. 곧 보자.
+14561 휴대폰 쓰기
+14562 휴대폰 꺼내기
+14563 ~PAD_LEFT~ ~PAD_RIGHT~: 신발 둘러보기 ~n~~INPUT_FRONTEND_ACCEPT~: 신발 구매 ~n~~INPUT_PICKUP~: 신발 두고 가기
+14564 ~PAD_LEFT~ ~PAD_RIGHT~: 안경 둘러보기 ~n~~INPUT_FRONTEND_ACCEPT~: 안경 구매 ~n~~INPUT_PICKUP~: 안경 두고 가기
+14565 ~PAD_LEFT~ ~PAD_RIGHT~: 모자 둘러보기 ~n~~INPUT_FRONTEND_ACCEPT~: 모자 구매 ~n~~INPUT_PICKUP~: 모자 두고 가기
+14566 ~INPUT_FRONTEND_ACCEPT~: 스웨터 구매 ~n~~INPUT_PICKUP~: 스웨터 두고 가기
+14567 ~INPUT_FRONTEND_ACCEPT~: 바지 구매 ~n~~INPUT_PICKUP~: 바지 두고 가기
+14568 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총 $420
+14569 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 $840
+14570 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG $840
+14571 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총 $5000
+14572 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~칼 $100
+14573 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄 $700
+14574 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총 $2450
+14575 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~SMG $1750
+14576 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총 $3500
+14577 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~화염병 $350
+14578 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총을 샀습니다.
+14579 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총 탄약을 ~1~발 샀습니다.
+14580 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총을 샀습니다.
+14581 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약을 ~1~발 샀습니다.
+14582 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG를 샀습니다.
+14583 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG 탄약을 ~1~발 샀습니다.
+14584 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총을 샀습니다.
+14585 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총 탄약을 ~1~발 샀습니다.
+14586 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~칼을 샀습니다.
+14587 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄을 샀습니다.
+14588 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총을 샀습니다.
+14589 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총 탄약을 ~1~발 샀습니다.
+14590 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~SMG를 샀습니다.
+14591 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~SMG 탄약을 ~1~발 샀습니다.
+14592 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총을 샀습니다.
+14593 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총 탄약을 ~1~발 샀습니다.
+14594 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~화염병을 샀습니다.
+14595 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~r~이미 칼을 갖고 있습니다.
+14596 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~화염병 ~1~개를 샀습니다.
+14597 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~수류탄 ~1~개를 샀습니다.
+14598 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~9mm 권총 탄약 17발 $25
+14599 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~산탄총 탄약 8발 $70
+14600 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~마이크로 SMG 탄약 50발 $20
+14601 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~저격소총 탄약 10발 $500
+14602 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격소총 탄약 30발 $55
+14603 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~SMG 탄약 30발 $20
+14604 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~카빈 소총 탄약 30발 $70
+14605 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복을 샀습니다.
+14606 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~방탄복 $300
+14607 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~r~이미 온전한 방탄복을 입고 있습니다.
+14608 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~9mm 권총 $420
+14609 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~산탄총 $840
+14610 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~마이크로 SMG $840
+14611 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~저격소총 $5000
+14612 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~칼 $100
+14613 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~수류탄 $700
+14614 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~돌격소총 $2450
+14615 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~SMG $1750
+14616 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~카빈 소총 $3500
+14617 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 그만두기~n~~g~화염병 $350
+14618 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~r~그 탄약은 더 들 수 없습니다.
+14619 현재 범죄 보기
+14620 경찰 기록 검색
+14621 1급 수배자 보기
+14622 경찰 지원 요청
+14623 주변 경찰 보기
+14624 기록 검색
+14625 범죄자 상위 20명 보기
+14626 즉각 출동 요청
+14627 현재 지역 순찰대 보기
+14628 U. L. 페이퍼
+14629 페고리노
+14630 그라벨리
+14631 음성 채팅
+14632 근거리
+14633 경고!
+14634 LCPD가 보내는 메시지
+14635 이 아동 미인 대회 웹사이트는 폐쇄되었습니다.
+14636 귀하의 IP 주소가 기록되었으며 곧 수사관이 연락할 것입니다.
+14637 날씨
+14638 변덕
+14639 맑음
+14640 흐림
+14641 이슬비
+14642 비
+14643 안개
+14644 짙은 안개
+14645 휴! 바깥은 지옥보다도 덥습니다! 바비큐와 얼음장 같은 맥주, 그리고 범죄율이 치솟는 계절이죠.
+14646 오늘 리버티 시티엔 햇살이 가득해 모두가 기분이 좋습니다. 열심히 일하는 미국인도, 이민자 미혼모도 마찬가지죠. 즐기세요!
+14647 바깥은 화창하지만 바람이 매섭습니다. 조심하세요, 여러분. 올더니 냄새가 여기까지 날 것 같네요.
+14648 오늘은 흐리고 폭풍이 몰아칠지도 모릅니다. 준비되셨나요? 슬슬 겁먹고 이성을 잃을 때입니다. 새 소식은 계속 위즐에서 확인하세요.
+14649 바깥엔 비가 내립니다, 여러분. 리버티 시티 거리에 흐르는 진보주의 쓰레기와 부도덕한 오물이 좀 씻겨 내려가길 바랍시다.
+14650 오늘은 한심한 이슬비뿐이니 걱정할 것 없습니다. 걱정할 때가 되면 위즐이 제일 먼저 알려 드리겠습니다.
+14651 환경을 아끼라고 누가 그럽니까? 환경은 우리 친구가 아닙니다. 바깥 안개는 유명인 살인 재판의 배심원보다도 답답하네요. 이걸 뚫으려면 힘 좋은 미국산 SUV가 필요합니다.
+14652 하늘에서 리버티 시티로 벼락이 쏟아집니다. 누군가에겐 정전기요, 누군가에겐 인류의 죄에 대한 그분의 분노겠죠. 판단은 여러분 몫입니다.
+14653 휘즈
+14654 스프렁크
+14655 버거 샷
+14656 클러킨 벨
+14657 e콜라
+14658 히트
+14659 릴리스 껌
+14660 meTV 방송
+14661 페르세우스
+14662 홍커스
+14663 후커 CNT
+14664 러스티 브라운
+14665 왜 데이트에 안 나왔어, 니코. 널 본다고 정말 들떴는데. xoxo
+14666 왜 안 나왔어. 딴 창녀랑 놀러 나간 거야? 그년한테 가... 그년한테 가라고!
+14667 왜 데이트에 못 온 거야, 니코. 경찰이 널 괴롭혔어? 이민자를 그렇게 대하다니 충격이야. xoxo
+14668 난 네가 이렇게 간절한데 날 이런 식으로 대하네. 너무 아파. 너무, 너무 아파...
+14669 내가 이런 대접을 받아야 돼? 내가 뭘 잘못해서 벌받는 거야? 사랑해!!
+14670 네 창녀한테 가. 그년한테 가. 그년이랑 떡 치라고! 내가 찾아낼 거야. 나한테서 널 뺏은 걸 후회하게 해 주겠어!!
+14671 의뢰인이랑 있어. 지금은 통화 못 해. 나도 보고 싶어. xoxo
+14672 난 일하는 여자야, 니코. 늘 너하고만 있을 순 없어. 이해해 줄 줄 알았는데. 곧 얘기해. xoxo
+14673 어머, 너 정말 적극적이다. 좋아. 지금은 통화 못 하니까 조금 이따 전화해. xoxo
+14674 날 약 올리려고 전화하는 거지. 네가 싸구려 창녀랑 떡 치는 소리는 듣기 싫어. 엿 먹어.
+14675 네 맘대로 날 들었다 놨다 할 순 없어. 네 싸구려 창녀들 같은 취급은 받기 싫어. 한동안 전화하지 마.
+14676 니코... 니코... 난 이거 못 하겠어. 전화 그만해.
+14677 네 생각을 했어, 아주 많이. 전화해. 널 봐야겠어. xoxo
+14678 그 싸구려 걸레들 만나다가 좀 쉴 틈이 나면 나한테 전화해서 데이트 좀 시켜 주지그래. xoxo
+14679 전화해. 네가 필요해, 니코. xoxo
+14680 지금 널 얼마나 사랑하는지 생각하고 있어. xoxo
+14681 이 가슴 속 심장은 오직 너만을 위해 뛰고 있어, 니코. xoxo
+14682 네 싸구려 창녀들도 이런 문자 보내?!
+14683 이제 널 위해 힘써 줄 수 없어, 니코. 네가 밖에서 싸구려 창녀랑 한 번 더 떡 치느니 교도소 샤워실에서 남자 천 명이랑 하는 게 나아.
+14684 여기 생활이 힘든 거 알아, 니코. 근데 이제 경찰을 막아 줄 순 없어. 우리 관계에 시간을 좀 들여. 한쪽만 노력해서 되는 게 아니잖아. xoxo
+14685 자기를 안 챙겨 줬다니 나도 믿기지 않아. 내가 널 필요로 하는 만큼 너도 내가 필요하잖아. 검찰 연줄이 필요하면 전화해. xoxo
+14686 우리 관계는 나한테 너무너무너무 소중해, 니코. LCPD에서 누가 널 건드리면 그놈 부 - 랄을 뽑아 버릴게. 전화만 해. xoxo
+14687 나한텐 너무 힘든 일이지만 끝내야겠어. 사랑하면 놓아주라고 하잖아...
+14688 네 더러운 싸구려 걸레들이랑 널 나눠 갖는 건 못 참겠어. 넌 다 그년들 거야. 가 버려. 우린 끝이야.
+14689 너무 아파. 너무, 너무 아파. 우린 끝이야, 니코....
+14690 나한테 없는 게 그년한텐 있어? 말해! 말하라고!!!! - 키키
+14691 날 시험하는 거지? 내가 네 곁에 남을지... 계속 사랑할지 보려고. 우리 사이는 너무 단단해서 안 끊어져, 니코. Xoxoxoxxoxo - 키키
+14692 넌 병들었어, 니코. 왜 날 이렇게 벌주는 거야? 내가 그럴 만한 짓을 했어? 정말 사랑해. 넌 날 너무 행복하게 하고 너무 슬프게 해. 어젯밤엔 내내 울면서 자위했어. 난 벼랑 끝이야... X - 키키
+14693 그년이 누구야??!?!?!!?!?!!?!?!?!!!!???? - 키키
+14694 내가 너무 뚱뚱해? 너무 똑똑해? 뭐야? 왜 자꾸 싸구려 창녀들을 만나. Xoxo - 키키
+14695 니코... 니코... 니이이이코... 니코오오오오오 코오오 코오오 코오오 - 키키
+14696 엄폐하기
+14697 데스매치에 초대받았습니다.
+14698 팀 데스매치에 초대받았습니다.
+14699 마피야 워크에 초대받았습니다.
+14700 팀 마피야 워크에 초대받았습니다.
+14701 팀 카 잭 시티에 초대받았습니다.
+14702 카 잭 시티에 초대받았습니다.
+14703 레이스에 초대받았습니다.
+14704 GTA 레이스에 초대받았습니다.
+14705 총격 레이스에 초대받았습니다.
+14706 팀 포츠에 초대받았습니다.
+14707 올 포 원/원 포 올에 초대받았습니다.
+14708 터프 워에 초대받았습니다.
+14709 딜 브레이커에 초대받았습니다.
+14710 행맨스 N.O.O.S.E.에 초대받았습니다.
+14711 밤 다 베이스 II에 초대받았습니다.
+14712 프리 모드에 초대받았습니다.
+14713 방금 문자 메시지를 받았습니다. 레이더 위에 아이콘으로 표시됩니다. 새 문자 메시지를 받을 때마다 이 아이콘이 알려 줍니다.
+14714 문자 메시지를 읽으려면 ~PAD_DPAD_UP~ 버튼을 눌러 휴대폰을 꺼내세요. 작은 아이콘이 떠 있을 때 ~INPUT_PHONE_ACCEPT~ 버튼을 누르면 바로 읽을 수 있습니다.
+14715 다른 때 메시지를 보려면 ~PAD_DPAD_UP~ 버튼을 누른 다음 ~INPUT_PHONE_ACCEPT~ 버튼을 눌러 휴대폰 메뉴로 들어가 '메시지'를 고르세요.
+14716 읽지 않은 메시지가 있으면 레이더 아래에 봉투 아이콘이 표시됩니다.
+14717 순위표를 보려면 PLAYSTATION Network에 로그인해야 합니다.~n~계속하려면 ~ACCEPT~ 버튼을 누르세요.
+14718 계속하려면 ~ACCEPT~ 버튼을 누르세요.
+14719 순위표를 보려면 PLAYSTATION Network에 로그인해야 합니다.
+14720 ZiT! 찾은 곡 GREENSLEEVES
+14721 ZiT! 찾은 곡 SCARBOROUGH
+14722 ZiT! 찾은 곡 NIKOLAI RIMSKY- KORSAKOV: Flight Of The Bumblebee
+14723 ZiT! 찾은 곡 GTA IV Theme
+14724 ZiT! 찾은 곡 RICHARD WAGNER: Ride Of The Valkyries
+14725 ZiT! 찾은 곡 ROY HAYNES: Snap Crackle
+14726 ZiT! 찾은 곡 WHITEY: Wrap It Up
+14727 ZiT! 찾은 곡 DUKE ELLINGTON: Take the 'A' Train
+14728 ZiT! 찾은 곡 !!!: Yadnus (Still Going To The Roadhouse Mix)
+14729 ZiT! 찾은 곡 BILLY COBHAM: Stratus
+14730 ZiT! 찾은 곡 RALPH MYERZ & THE JACK HERREN BAND: The Teacher
+14731 ZiT! 찾은 곡 TOM SCOTT AND THE L.A. EXPRESS: Sneakin' In The Back
+14732 ZiT! 찾은 곡 QUEEN: One Vision
+14733 ZiT! 찾은 곡 DAVID AXELROD: Holy Thursday
+14734 ZiT! 찾은 곡 HEART: Straight On
+14735 ZiT! 찾은 곡 DAVID MCCALLUM: The Edge
+14736 ZiT! 찾은 곡 BLACK SABBATH: Heaven And Hell
+14737 ZiT! 찾은 곡 ALEKSANDER MALISZEWSKI: Pokusa
+14738 ZiT! 찾은 곡 JOE WALSH: Rocky Mountain Way
+14739 ZiT! 찾은 곡 RYO KAWASAKI: Raisins
+14740 ZiT! 찾은 곡 ELTON JOHN: Street Kids
+14741 ZiT! 찾은 곡 GONG: Heavy Tune
+14742 ZiT! 찾은 곡 THE BLACK CROWES: Remedy
+14743 ZiT! 찾은 곡 MARC MOULIN: Stomp
+14744 ZiT! 찾은 곡 THE SMASHING PUMPKINS: 1979
+14745 ZiT! 찾은 곡 IGGY POP: I Wanna Be Your Dog
+14746 ZiT! 찾은 곡 DAVID BOWIE: Fascination
+14747 ZiT! 찾은 곡 GENESIS: Mama
+14748 ZiT! 찾은 곡 BOB SEGER & THE SILVER BULLET BAND: Her Strut
+14749 ZiT! 찾은 곡 ZZ TOP: Thug
+14750 ZiT! 찾은 곡 WAR: Galaxy
+14751 ZiT! 찾은 곡 GODLEY & CREME: Cry
+14752 ZiT! 찾은 곡 HELLO: New York Groove
+14753 ZiT! 찾은 곡 STEVIE NICKS: Edge Of Seventeen
+14754 ZiT! 찾은 곡 THE SISTERS OF MERCY: Dominion / Mother Russia
+14755 ZiT! 찾은 곡 Q LAZZARUS: Goodbye Horses
+14756 ZiT! 찾은 곡 ELO: Evil Woman
+14757 ZiT! 찾은 곡 STEVE MARRIOTT'S SCRUBBERS: Cocaine
+14758 ZiT! 찾은 곡 THIN LIZZY: Jailbreak
+14759 ZiT! 찾은 곡 R.E.M.: Turn You Inside Out
+14760 ZiT! 찾은 곡 GOLDFRAPP: Ooh La La
+14761 ZiT! 찾은 곡 RICK JAMES: Come Into My Life
+14762 ZiT! 찾은 곡 MYSTIKAL: Shake Ya Ass
+14763 ZiT! 찾은 곡 DOLPHIN: RAP
+14764 ZiT! 찾은 곡 SERYOGA: King Ring
+14765 ZiT! 찾은 곡 OLEG KVASHA: Zelenoglazoe Taksi (club remix)
+14766 ZiT! 찾은 곡 MARAKESH: Jdat
+14767 ZiT! 찾은 곡 RANETKI: O Tebe
+14768 ZiT! 찾은 곡 RUSLANA: Wild Dances
+14769 ZiT! 찾은 곡 BASTA: Mama
+14770 ZiT! 찾은 곡 ZVERY: Kvartira
+14771 ZiT! 찾은 곡 DON OMAR: Salio El Sol
+14772 ZiT! 찾은 곡 HECTOR EL FATHER: Maldades
+14773 ZiT! 찾은 곡 TITO EL BAMBINO: Siente El Boom (Remix)
+14774 ZiT! 찾은 곡 WISIN Y YANDEL: Sexy Movimiento
+14775 ZiT! 찾은 곡 CALLE 13: Atrevete-te-te
+14776 ZiT! 찾은 곡 DADDY YANKEE: Impacto
+14777 ZiT! 찾은 곡 VOLTIO: Ponmela
+14778 ZiT! 찾은 곡 ANGEL Y KHRIZ: Ven Bailalo
+14779 ZiT! 찾은 곡 LLOYD: Get It Shawty
+14780 ZiT! 찾은 곡 NE - YO: Because Of You
+14781 ZiT! 찾은 곡 GLUKOZA: Schweine
+14782 ZiT! 찾은 곡 GRUPPA KINO: Gruppa Krovi
+14783 ZiT! 찾은 곡 LENINGRAD: Nikogo Ne Zhalko
+14784 ZiT! 찾은 곡 SPLIN: Liniya Zhizni
+14785 ZiT! 찾은 곡 GET SHAKES: Disneyland Part 1
+14786 ZiT! 찾은 곡 DELUKA: Sleep Is Impossible
+14787 ZiT! 찾은 곡 BOBBY KONDERS: Intro
+14788 ZiT! 찾은 곡 BURRO BANTON: Badder Den Dem
+14789 ZiT! 찾은 곡 CHOPPA CHOP: Set It Off
+14790 ZiT! 찾은 곡 MAVADO: Real Mckoy
+14791 ZiT! 찾은 곡 JABBA: Raise It Up
+14792 ZiT! 찾은 곡 BUNJI GARLIN: Brrrt
+14793 ZiT! 찾은 곡 RICHIE SPICE: Youths So Cold
+14794 ZiT! 찾은 곡 CHUCK FENDA: All About Da Weed
+14795 ZiT! 찾은 곡 CHEZIDEK: Call Pon Dem
+14796 ZiT! 찾은 곡 MAVADO: Last Night
+14797 ZiT! 찾은 곡 SPRAGGA BENZ: Da Order
+14798 ZiT! 찾은 곡 BOUNTY KILLER: Bullet Proof Skin
+14799 ZiT! 찾은 곡 SHAGGY: Church Heathen
+14800 ZiT! 찾은 곡 MUNGA: No Fraid A
+14801 ZiT! 찾은 곡 BUJU BANTON: Driver A
+14802 ZiT! 찾은 곡 PADDED CELL: Signal Failure (GTA Version)
+14803 ZiT! 찾은 곡 BLACK DEVIL DISCO CLUB: The Devil In Us (Dub)
+14804 ZiT! 찾은 곡 ONE + ONE: No Pressure (Deadmau5 Remix)
+14805 ZiT! 찾은 곡 ALEX GOPHER: Brain Leech (Bugged Mind Remix)
+14806 ZiT! 찾은 곡 K.I.M.: B.T.T.T.T.R.Y. (Bag Raiders Remix)
+14807 ZiT! 찾은 곡 SIMIAN MOBILE DISCO: Tits & Acid
+14808 ZiT! 찾은 곡 NITZER EBB: Let Your Body Learn
+14809 ZiT! 찾은 곡 KAVINSKY: Testarossa (Sebastian Remix)
+14810 ZiT! 찾은 곡 CHRIS LAKE VS DEADMAU5: I Thought Inside Out (Original Mix)
+14811 ZiT! 찾은 곡 BOYS NOIZE: & Down
+14812 ZiT! 찾은 곡 JUSTICE: Waters Of Nazareth
+14813 ZiT! 찾은 곡 KILLING JOKE: Turn To Red
+14814 ZiT! 찾은 곡 PLAYGROUP: Make It Happen (Instrumental)
+14815 ZiT! 찾은 곡 LIQUID LIQUID: Optimo
+14816 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Satisfy My Soul
+14817 ZiT! 찾은 곡 GREENSKEEPERS: Vagabond
+14818 ZiT! 찾은 곡 JULIETTE AND THE LICKS: Inside The Cage (David Gilmour Girls Remix)
+14819 ZiT! 찾은 곡 MAINO: Get Away Driver
+14820 ZiT! 찾은 곡 RED CAFE: Stick'm
+14821 ZiT! 찾은 곡 TRU LIFE: Wet 'em Up
+14822 ZiT! 찾은 곡 JOHNNY POLYGON: Price On Your Head
+14823 ZiT! 찾은 곡 GROUP HOME: Supa Star
+14824 ZiT! 찾은 곡 BRAND NUBIAN: All For One
+14825 ZiT! 찾은 곡 SPECIAL ED: I Got It Made
+14826 ZiT! 찾은 곡 JERU THE DAMAJA: D. Original
+14827 ZiT! 찾은 곡 MARLEY MARL FEAT CRAIG G: Droppin' Science
+14828 ZiT! 찾은 곡 MC LYTE: Cha Cha Cha
+14829 ZiT! 찾은 곡 AUDIO 2: Top Billin'
+14830 ZiT! 찾은 곡 STETSASONIC: Go Stetsa 1
+14831 ZiT! 찾은 곡 T LA ROCK & JAZZY JAY: It's Yours
+14832 ZiT! 찾은 곡 GANG STARR: Who's Gonna Take The Weight?

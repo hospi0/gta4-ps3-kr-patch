@@ -1,0 +1,440 @@
+42365 에어 하키를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42366 누구와 에어 하키를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~PAD_X~: 클레이~n~~INPUT_PICKUP~: 나가기
+42367 누구와 에어 하키를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~INPUT_PICKUP~: 나가기
+42368 누구와 에어 하키를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42369 누구와 에어 하키를 하시겠습니까?~n~~PAD_A~: 테리~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42370 짐과 에어 하키를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42371 테리와 에어 하키를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42372 클레이와 에어 하키를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42373 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42374 짐과 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42375 테리와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42376 클레이와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42377 짐, 테리와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42378 짐, 클레이와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42379 테리, 클레이와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42380 짐, 테리, 클레이와 하이로 카드를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.~n~한 판 $10
+42381 카드를 할 현금이 부족합니다.~n~한 판 $10
+42382 올더니 해변 경주
+42383 올더니 카지노 경주
+42384 올더니 산업 단지 경주
+42385 보한 번화가 경주
+42386 올더니 시티 경주
+42387 공원 서킷 경주
+42388 튜더 부두 경주
+42389 쇼틀러역 경주
+42390 보한 계단 경주
+42391 로스트
+42392 데스 에인절스
+42393 거리 오토바이
+42394 자동차
+42395 각자도생
+42396 가짜 테러라니 왠지 막 흥분되네, 클레비츠. 헬기가 착륙할 때 해치우든, 공항을 빠져나가는 차량 행렬을 처리하든 해. 참, 활주로 구역에 갇히면 남서쪽 문에 있는 내 사람이 도와줄 거야. - TS III
+42397 훌륭했어. 네가 달아 준 도청기를 듣고 싶으면 123-555-0160으로 전화해. - TS III
+42398 아직 네가 할 일이 있어. 일이 필요하면 전화해. - TS III
+42399 소식통 말로는 네가 공항 안에 갇혔다던데. 남서쪽 문에 문을 열어 줄 사람이 있어. - TS III
+42400 죄송합니다. ZiT가 지금 듣는 노래를 찾지 못했습니다.
+42401 ZiT! 찾은 곡 MILES DAVIS: Move
+42402 ZiT! 찾은 곡 ART BLAKEY AND THE JAZZ MESSENGERS: Moanin'
+42403 ZiT! 찾은 곡 CHARLIE PARKER: Night & Day
+42404 ZiT! 찾은 곡 DIZZY GILLESPIE: Whisper Not
+42405 ZiT! 찾은 곡 SONNY ROLLINS: St Thomas
+42406 ZiT! 찾은 곡 CHET BAKER: Let's Get Lost
+42407 ZiT! 찾은 곡 JOHN COLTRANE: Giant Steps
+42408 ZiT! 찾은 곡 COUNT BASIE: April In Paris
+42409 ZiT! 찾은 곡 GROVER WASHINGTON, JR: Knucklehead
+42410 ZiT! 찾은 곡 ROY AYERS: Funk In The Hole
+42411 ZiT! 찾은 곡 THE WHO: The Seeker
+42412 ZiT! 찾은 곡 PHILIP GLASS: Pruit Igoe
+42413 ZiT! 찾은 곡 STYLES P: What's the problem
+42414 ZiT! 찾은 곡 CREATIVE SOURCE: Who Is He And What Is He To You
+42415 ZiT! 찾은 곡 MANDRILL: Livin'It Up
+42416 ZiT! 찾은 곡 THE O'JAYS: Give The People What They Want
+42417 ZiT! 찾은 곡 GIL SCOTT-HERON: Home Is Where The Hatred Is
+42418 ZiT! 찾은 곡 MANU DIBANGO: New Bell
+42419 ZiT! 찾은 곡 RAMP: Daylight
+42420 ZiT! 찾은 곡 THE METERS: Just Kissed My Baby
+42421 ZiT! 찾은 곡 FELA KUTI: Sorrow,Tears & Blood
+42422 ZiT! 찾은 곡 THE PRAIRE CARTEL: Homicide
+42423 ZiT! 찾은 곡 FEMI KUTI: Truth Don Die
+42424 ZiT! 찾은 곡 LONNIE LISTON SMITH: A Chance For Peace
+42425 ZiT! 찾은 곡 UNCLE MURDA: Anybody Can Get It
+42426 ZiT! 찾은 곡 FELA KUTI: Zombie
+42427 ZiT! 찾은 곡 MAXIMUM PENALTY: All Your Boyz
+42428 ZiT! 찾은 곡 BAD BRAINS: Right Brigade
+42429 ZiT! 찾은 곡 SHEER TERROR: Just Can't Hate Enough LIVE
+42430 ZiT! 찾은 곡 CRO-MAGS: It's The Limit
+42431 ZiT! 찾은 곡 SICK OF IT ALL: Injustice System
+42432 ZiT! 찾은 곡 LEEWAY: Enforcer
+42433 ZiT! 찾은 곡 UNDERDOG: Back To Back
+42434 ZiT! 찾은 곡 AGNOSTIC FRONT: Victim In Pain
+42435 ZiT! 찾은 곡 MURPHY'S LAW : A Day In The Life
+42436 ZiT! 찾은 곡 KILLING TIME: Tell Tale
+42437 ZiT! 찾은 곡 CERRONE: Supernature
+42438 ZiT! 찾은 곡 GINO SOCCIO: Dancer
+42439 ZiT! 찾은 곡 RAINBOW BROWN: Till You Surrender
+42440 ZiT! 찾은 곡 HARRY THUMANN: Underwater
+42441 ZiT! 찾은 곡 ELECTRIK FUNK: On A Journey
+42442 ZiT! 찾은 곡 DON RAY: Standing In The Rain
+42443 ZiT! 찾은 곡 PETER BROWN: Burning Love Breakdown
+42444 ZiT! 찾은 곡 SKATT BROS.: Walk The Night
+42445 ZiT! 찾은 곡 SUZY Q: Get On Up And Do It Again
+42446 ZiT! 찾은 곡 TAMIKO JONES: Can't Live Without Your Love
+42447 ZiT! 찾은 곡 JEAN MICHEL JARRE: Oxygene Pt.4
+42448 ZiT! 찾은 곡 RAY LYNCH: The Oh Of Pleasure
+42449 ZiT! 찾은 곡 STEVE ROACH: Arrival
+42450 ZiT! 찾은 곡 MICHAEL SHRIEVE: Communique: Approach Spiral
+42451 ZiT! 찾은 곡 APHEX TWIN: Selected Ambient Works Vol. II CD2, TRK5
+42452 ZiT! 찾은 곡 TANGERINE DREAM: Remote Viewing
+42453 ZiT! 찾은 곡 TERRY RILEY: A Rainbow In Curved Air
+42454 ZiT! 찾은 곡 Global Communication: 8:07
+42455 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS AND DAMIAN MARLEY: Stand Up Jamrock
+42456 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Wake Up And Live
+42457 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Rebel Music (3 O'Clock Roadblock)
+42458 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: So Much Trouble In The World
+42459 ZiT! 찾은 곡 STEPHEN MARLEY: Chase Dem
+42460 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Rat Race
+42461 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Pimper's Paradise
+42462 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Concrete Jungle
+42463 ZiT! 찾은 곡 SOS BAND: Just Be Good To Me
+42464 ZiT! 찾은 곡 RAHEEM DEVAUGHN: You
+42465 ZiT! 찾은 곡 CASSIE: Me & U
+42466 ZiT! 찾은 곡 JODECI: Freek 'n You
+42467 ZiT! 찾은 곡 MINNIE RIPERTON: Inside My Love
+42468 ZiT! 찾은 곡 DRU HILL: In My Bed (So So Def Mix)
+42469 ZiT! 찾은 곡 THE ISLEY BROTHERS: Footsteps In The Dark
+42470 ZiT! 찾은 곡 JILL SCOTT: Golden
+42471 ZiT! 찾은 곡 FREDDIE JACKSON: Have You Ever Loved Somebody
+42472 ZiT! 찾은 곡 ALEXANDER O'NEAL: Criticize
+42473 ZiT! 찾은 곡 MARVIN GAYE: Inner City Blues (Make Me Wanna Holler)
+42474 ZiT! 찾은 곡 GINUWINE: Pony
+42475 ZiT! 찾은 곡 BARRY WHITE: It's Only Love Doing Its Thing
+42476 ZiT! 찾은 곡 MTUME: C.O.D (I'll Deliver)
+42477 ZiT! 찾은 곡 LOOSE ENDS: Hangin' On A String (Contemplating)
+42478 ZiT! 찾은 곡 SERYOGA: The Invasion
+42479 ZiT! 찾은 곡 CJ: I Want You
+42480 ZiT! 찾은 곡 R. KELLY: Bump N' Grind
+42481 ZiT! 찾은 곡 LCD SOUNDSYSTEM: Get Innocuous!
+42482 ZiT! 찾은 곡 THE BOGGS: Arm In Arm (Shy Child Remix)
+42483 ZiT! 찾은 곡 HUMMINGBIRD: You Can't Hide
+42484 ZiT! 찾은 곡 LES SAVY FAV: Raging In The Plague Age
+42485 ZiT! 찾은 곡 BUSTA RHYMES: Where's My Money
+42486 ZiT! 찾은 곡 UNKLE: Mayday (Featuring Duke Spirit)
+42487 ZiT! 찾은 곡 TOM VEK: One Horse Race
+42488 ZiT! 찾은 곡 CHEESEBURGER: Cocaine
+42489 부패한 정치인
+42490 레이더 위에 표시되는 정보는 로스트 갱단원들의 전투력입니다. 이름 옆의 색깔 막대로 나타납니다.
+42491 갱단원은 함께 일을 끝낼 때마다 더 강해집니다. 총격전에서 더 큰 도움이 됩니다.
+42492 일을 하다 죽으면 새로운 로스트 갱단원으로 교체됩니다.
+42493 ~BLIP_114~ 표시는 갱 전쟁의 집합 장소입니다. 그곳으로 가서 다른 로스트 단원들과 만나세요. 갱 전쟁에서는 다른 갱단과 싸웁니다. 도시 곳곳에서 여러 갱 전쟁이 벌어집니다.
+42494 도시 곳곳에서는 늘 여러 갱 전쟁이 벌어집니다. ~BLIP_114~ 표시로 나타납니다. 갱 전쟁은 로스트 갱단원들의 전투력을 올리는 좋은 방법입니다.
+42495 갱 전쟁을 시작하려면 오토바이를 타고 있어야 합니다.
+42496 저주받은...
+42497 의논할 일이 있어. 네 의견이 필요해, 조니. 집으로 와.
+42498 리즈 토레스를 만나러 가 봐. 우리가 찾은 물건을 좀 팔아 줄지도 몰라. 괜찮으면 인천 애비뉴 옆에 있는 브라이언한테서 받아 가.
+42499 어디로 튄 거야, 형제?
+42500 레이네서 봐...
+42501 왜 안 나타났어? 데이트 약속이었잖아.
+42502 같이 노는 줄 알았는데, 형제.
+42503 조너선? 형제들이랑 노는 것보다 중요한 일이 뭐야?
+42504 널 기다리다 지쳤어, 조니.
+42505 화력이 필요하면 알려 줘. 네가 찾는 걸 집에 놔둘 수 있을지도 몰라.
+42506 하하. 조니, 데드비트 놈들 웹사이트 링크 보냈어. 한번 봐!
+42507 특별 능력 사용 가능 - 변형 3
+42508 특별 능력 사용 가능 - 변형 4
+42509 조만간 놀자.
+42510 뭐라도 하자.
+42511 조니, 일만 하려니 지겹네. 언제 한번 신나게 놀자.
+42512 일만 하고 놀지 않으면 조니는 바보가 되지. 놀자.
+42513 도움이 필요하면 테리랑 클레이가 받쳐 줄 거야. 아무한테나 전화해.
+42514 이제 지부장이니까 특권을 써야지. 테리랑 클레이 엉덩이 좀 떼게 해서 도와 달라고 해.
+42515 너 테리랑 클레이를 너무 봐주는 것 같아. 전화해서 좀 거들게 해.
+42516 뒤숭숭한 때잖아. 일이 험해지면 T랑 C한테 도와 달라고 해.
+42517 좋은 경주였어. 이 멍든 데를 다 찜질해야겠네.
+42518 젠장. 재키가 이 멍을 보면 날 죽이려 들 거야. 경주 잘했어.
+42519 그렇게 두들겨 맞기엔 너무 늙었나 봐. 경주 잘했어.
+42520 죽을 뻔하긴 했지만 경주 재미있었어. 금방 전화해, 형제.
+42521 그 사랑의 한 방을 너무 심각하게 받아들이진 마. 경주 잘했어.
+42522 젠장, 난 방망이로 널 친 게 이번 경주에서 제일 좋았어. 넌 어때?
+42523 경주 잘했어. 넌 맞히기 쉬운 표적이네. 하하.
+42524 그 방망이 솜씨면 스윙어스에서 뛰어도 되겠어. 경주 잘했어.
+42525 경주는 운이 없었네. 좀 더 공격적으로 해 봐.
+42526 그렇게 평화주의자처럼 굴면 경주에서 못 이겨. 나중에 봐, 형제.
+42527 다음 경주엔 운이 따르길. 타석에 들어서라고.
+42528 조니. 내가 아는 폭주족 중에 네가 제일 상냥해. 다음 경주엔 공격적으로 굴어.
+42529 언제 클럽하우스에서 놀자. 팔씨름도 하고 당구도 치고 카드도 하고. 아니면 에어 하키나 다트나 당구나... 젠장, 할 게 널렸네. 전화해.
+42530 금방 또 놀자.
+42531 브라이언의 옛 아파트에서 자. 걔가 다시 나타날 일은 없을 테니까. 클럽하우스의 그 낡은 침대보단 훨씬 낫지.
+42532 불난 뒤에 나랑 애들이 브라이언 아파트를 고쳐 놨어. 거기서 자. 여전히 똥통이지만 클럽하우스의 낡은 침대보단 나을지도 몰라.
+42533 야, 내가 클럽에 남아 있었다고 재키한테 말하지 마. 고마워.
+42534 미안. 도저히 그 클럽을 못 나가겠더라. 너도 결혼하면 무슨 말인지 알 거야. 나중에 봐.
+42535 누구와 다트를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~PAD_X~: 클레이~n~~INPUT_PICKUP~: 나가기
+42536 누구와 다트를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~INPUT_PICKUP~: 나가기
+42537 누구와 다트를 하시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42538 누구와 다트를 하시겠습니까?~n~~PAD_A~: 테리~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42539 짐과 다트를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42540 테리와 다트를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42541 클레이와 다트를 하려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42542 누구와 당구를 치시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~PAD_X~: 클레이~n~~INPUT_PICKUP~: 나가기
+42543 누구와 당구를 치시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 테리~n~~INPUT_PICKUP~: 나가기
+42544 누구와 당구를 치시겠습니까?~n~~PAD_A~: 짐~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42545 누구와 당구를 치시겠습니까?~n~~PAD_A~: 테리~n~~PAD_B~: 클레이~n~~INPUT_PICKUP~: 나가기
+42546 짐과 당구를 치려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42547 테리와 당구를 치려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42548 클레이와 당구를 치려면 ~INPUT_PICKUP~ 버튼을 누르세요.
+42549 죽인 증인
+42550 구한 증인
+42551 뺏은 오토바이
+42552 잃은 구역
+42553 뺏은 구역
+42554 통과한 체크포인트
+42555 외로운 늑대로 버틴 시간
+42556 술에 취했습니다. 눈앞이 흐려 걷거나 운전하기 어렵습니다. 균형을 잃지 말고 클레이를 집에 데려다주세요. 곧 술이 깹니다.
+42557 술에 취했습니다. 눈앞이 흐려 걷거나 운전하기 어렵습니다. 균형을 잃지 말고 짐을 집에 데려다주세요. 곧 술이 깹니다.
+42558 이제 로스트 모터사이클 클럽의 지부장입니다.
+42559 언제든 테리나 클레이에게 전화해 도움을 청할 수 있습니다. 일할 때 지원군이 되어 줍니다.
+42560 도움을 청하려면 테리나 클레이에게 전화해 지원군을 고르세요.
+42561 테리와 클레이의 능력치는 레이더 바로 위에 표시됩니다. ~INPUT_PHONE_PUT_AWAY~ 버튼을 누르면 능력치를 더 자세히 볼 수 있습니다.
+42562 클레이와 팔씨름할 현금이 부족합니다.~n~판돈 $20
+42563 짐과 팔씨름할 현금이 부족합니다.~n~판돈 $20
+42564 GTAIV:The Lost and Damned 파티에 초대받았습니다.
+42565 GTAIV:The Lost and Damned - 프리 모드에 초대받았습니다.
+42566 GTAIV:The Lost and Damned - 증인 보호에 초대받았습니다.
+42567 GTAIV:The Lost and Damned - 클럽 일에 초대받았습니다.
+42568 GTAIV:The Lost and Damned - 경주에 초대받았습니다.
+42569 GTAIV:The Lost and Damned - 팀 데스매치에 초대받았습니다.
+42570 GTAIV:The Lost and Damned - 도시를 차지하라에 초대받았습니다.
+42571 GTAIV:The Lost and Damned - 외로운 늑대에 초대받았습니다.
+42572 GTAIV:The Lost and Damned - 데스매치에 초대받았습니다.
+42573 GTAIV:The Lost and Damned - 바로 플레이에 초대받았습니다.
+42574 우릴 놓쳤네.
+42575 야, 좋은 구경 놓쳤어.
+42576 너도 왔어야 했는데. 끝내줬어.
+42577 즐겁게 지내고 있길 바라. 좋은 걸 놓쳤으니까.
+42578 나랑 테리도 한판 뛰고 싶어. 도움이 필요하면 알려 줘.
+42579 몸이 근질근질하네. 나랑 테리가 뒤를 받쳐 줘야 되면 알려 줘.
+42580 나랑 T는 몸이 근질거려. 우릴 풀어 줘. 어서.
+42581 도움이 필요하면 나나 테리한테 전화만 해. 알았지?
+42582 오토바이 배달이 필요하면 로드 캡틴한테 전화해. 바로 나 말이야.
+42583 특별 능력 사용 가능 - 변형 2
+42584 같이 놀자, 형제.
+42585 형제, 같이 좀 쉬자.
+42586 요, 조니. 왜 이제 전화 안 해?
+42587 조니. 조만간 한번 뛰자.
+42588 그걸 때린 거라고 하는 거야? 내 여동생이 더 세게 치겠다. 금방 또 경주하자.
+42589 너 진짜 독한 새끼구나? 금방 또 경주하자.
+42590 재대결하자. 다음번에도 그렇게 냉정한지 보고 싶어.
+42591 네 형제를 쳤어? 충격이야, 조니. 금방 재대결하자.
+42592 방망이로 맞은 기분이 어때, 조니? 전화해.
+42593 오, 조니. 넌 맞히기 쉬운 표적이야. 안 무서우면 금방 또 경주하자.
+42594 난 낮게 휘둘러, 조니. 진짜 금방 또 경주하자.
+42595 젠장. 내가 친 게 너였어? 그랬으면 좋겠네. 금방 전화해.
+42596 조니. 경주는 공격적인 남자들의 스포츠야. 넌 다트나 해.
+42597 조니. 다음엔 에어 하키나 할까 봐. 방망이 휘두를 배짱도 없으니까.
+42598 방망이는 사람 치라고 주는 거야, 조니. 다음엔 좀 써 보지 그래?
+42599 친구 사귀려고 달리는 거 아니잖아. 이기려고 누구 얼굴을 쳐야 되면 씨발 쳐. 금방 보자.
+42600 다음에 보자, 조니.
+42601 방금 있었는데 없어졌네. 어떻게 된 거야?
+42602 조니, 네 헥서가 망가졌다며. 전화하면 고쳐서 갖다줄게.
+42603 형제, 스트립 클럽에선 왜 나갔어? 여자 다루는 내 재능에 질투 났어? 뭐라도 배웠을 텐데.
+42604 클럽에서 여자들이랑 있게 자리 비켜 줘서 고마워. 분위기 완전히 깨고 있었거든. 금방 놀자, 응?
+42605 ZiT! 찾은 곡 BILLIE HOLIDAY: Fine and Mellow
+42606 ZiT! 찾은 곡 TESTERS: Body Music
+42607 ZiT! 찾은 곡 BLONDE ACID CULT: Calypso
+42608 ZiT! 찾은 곡 BLONDE ACID CULT: Shake It Loose
+42609 ZiT! 찾은 곡 FREE BLOOD: Quick And Painful
+42610 ZiT! 찾은 곡 THE CARPS: Porgie & Bess (Big Booty Girls)
+42611 ZiT! 찾은 곡 THE CARPS: Veronica Belmont
+42612 ZiT! 찾은 곡 THE JANE SHERMANS: I Walk Alone
+42613 ZiT! 찾은 곡 MAGIC DIRT: Get Ready To Die
+42614 ZiT! 찾은 곡 BRAZILIAN GIRLS: Nouveau Americain
+42615 ZiT! 찾은 곡 TK WEBB & THE VISIONS: Shame
+42616 ZiT! 찾은 곡 FREELAND: Borderline
+42617 ZiT! 찾은 곡 SCISSORS FOR LEFTY: Consumption Junction
+42618 ZiT! 찾은 곡 THE SOFT PACK: Nightlife
+42619 ZiT! 찾은 곡 JAPANTHER: Radical Businessman
+42620 ZiT! 찾은 곡 FOXYLANE: Same Shirt
+42621 ZiT! 찾은 곡 FOXYLANE: Command
+42622 ZiT! 찾은 곡 MONOTONIX: Body Language
+42623 ZiT! 찾은 곡 STYX: Renegade
+42624 ZiT! 찾은 곡 LYNYRD SKYNYRD: Saturday Night Special
+42625 ZiT! 찾은 곡 STEPPENWOLF: Ride With Me
+42626 ZiT! 찾은 곡 THE JAMES GANG: Funk #49
+42627 ZiT! 찾은 곡 AEROSMITH: Lord Of The Thighs
+42628 ZiT! 찾은 곡 DEEP PURPLE: Highway Star
+42629 ZiT! 찾은 곡 FOGHAT: Drivin' Wheel
+42630 ZiT! 찾은 곡 THE DOORS: Five To One
+42631 ZiT! 찾은 곡 JEFFERSON STARSHIP: Jane
+42632 ZiT! 찾은 곡 NAZARETH: Hair Of The Dog
+42633 ZiT! 찾은 곡 TUBEWAY ARMY: Bombers
+42634 ZiT! 찾은 곡 NAZARETH: Changin' Times
+42635 ZiT! 찾은 곡 BLACK OAK ARKANSAS: Hot and Nasty
+42636 ZiT! 찾은 곡 BON JOVI: Wanted Dead Or Alive
+42637 ZiT! 찾은 곡 BREAKWATER: Release The Beast
+42638 ZiT! 찾은 곡 NEW YORK DOLLS: Private World
+42639 ZiT! 찾은 곡 THE DOOBIE BROTHERS: Long Train Running
+42640 ZiT! 찾은 곡 THE EDGAR WINTER GROUP: Free Ride
+42641 ZiT! 찾은 곡 WARREN ZEVON: Lawyers, Guns and Money
+42642 ZiT! 찾은 곡 PYTHON LEE JACKSON Feat. ROD STEWART: In A Broken Dream
+42643 ZiT! 찾은 곡 RARE EARTH: (I Know) I'm Losing You
+42644 ZiT! 찾은 곡 ROBIN TROWER: Day Of The Eagle
+42645 ZiT! 찾은 곡 BILLY SQUIER: The Stroke
+42646 ZiT! 찾은 곡 TED NUGENT: Hey Baby
+42647 ZiT! 찾은 곡 THE CULT: Born To Be Wild
+42648 ZiT! 찾은 곡 LOVE AND ROCKETS: Motorcycle
+42649 ZiT! 찾은 곡 MOTORHEAD: Ace Of Spades
+42650 ZiT! 찾은 곡 IRON MAIDEN: Run To The Hills
+42651 ZiT! 찾은 곡 IRON MAIDEN: The Trooper
+42652 ZiT! 찾은 곡 MOTLEY CRUE: Wild Side
+42653 ZiT! 찾은 곡 MOTLEY CRUE: Kickstart My Heart
+42654 ZiT! 찾은 곡 SAXON: Wheels Of Steel
+42655 ZiT! 찾은 곡 JUDAS PRIEST: Breaking The Law
+42656 ZiT! 찾은 곡 THE DOOBIE BROTHERS: China Grove
+42657 ZiT! 찾은 곡 KUDU: Give Me Your Head
+42658 ZiT! 찾은 곡 TAME IMPALA: Half Full Glass Of Wine
+42659 ZiT! 찾은 곡 THE BRONX: Knifeman
+42660 ZiT! 찾은 곡 GAME REBELLION: Dance Girl (GTA MIX)
+42661 ZiT! 찾은 곡 THE YELLING: Blood On The Steps
+42662 ZiT! 찾은 곡 LOU REED: Vicious
+42663 ZiT! 찾은 곡 TERMANOLOGY: Here In Liberty City
+42664 ZiT! 찾은 곡 FREEWAY: Car Jack
+42665 ZiT! 찾은 곡 SAIGON: Spit
+42666 ZiT! 찾은 곡 SKYZOO: The Chase Is On
+42667 ZiT! 찾은 곡 CONSEQUENCE: I Hear Footsteps
+42668 ZiT! 찾은 곡 TALIB KWELI: My Favorite Song
+42669 ZiT! 찾은 곡 AT THE GATES: Slaughter Of The Soul
+42670 ZiT! 찾은 곡 DRIVE BY AUDIO: Jailbait
+42671 ZiT! 찾은 곡 CELTIC FROST: Inner Sanctum
+42672 ZiT! 찾은 곡 ENTOMBED: Drowned
+42673 ZiT! 찾은 곡 SEPULTURA: Dead Embryonic Cells
+42674 ZiT! 찾은 곡 DEICIDE: Dead By Dawn
+42675 ZiT! 찾은 곡 CANNIBAL CORPSE: I Cum Blood
+42676 ZiT! 찾은 곡 BATHORY: Call From The Grave
+42677 ZiT! 찾은 곡 KREATOR: Awakening Of The Gods
+42678 ZiT! 찾은 곡 TERRORIZER: Fear Of Napalm
+42679 ZiT! 찾은 곡 ROD STEWART: Every Picture Tells A Story
+42680 ZiT! 찾은 곡 AC/DC: Touch Too Much
+42681 ZiT! 찾은 곡 KILL MEMORY CRASH: Hell On Wheels
+42682 ZiT! 찾은 곡 KREEPS: The Hunger (Blood In My Mouth)
+42683 ZiT! 찾은 곡 BUSTA RHYMES FEAT. RON BROWZ: Arab Money
+42684 ZiT! 찾은 곡 BUSTA RHYMES FEAT. YOUNG JEEZY & JADAKISS: Conglomerate
+42685 ZiT! 찾은 곡 T.I. FEAT. SWIZZ BEATZ: Swing Ya Rag
+42686 ZiT! 찾은 곡 RON BROWZ: Jumping Out The Window
+42687 ZiT! 찾은 곡 DJ KHALED FEAT. KANYE WEST & T-PAIN: Go Hard
+42688 ZiT! 찾은 곡 KARDINAL OFFISHALL FEAT. AKON & SEAN PAUL: Dangerous (Remix)
+42689 ZiT! 찾은 곡 JOHN LEGEND FEAT ANDRE 3000: Green Light
+42690 ZiT! 찾은 곡 KANYE WEST: Love Lockdown
+42691 ZiT! 찾은 곡 B.O.B: Auto-Tune
+42692 ZiT! 찾은 곡 GREENSLEEVES
+42693 ZiT! 찾은 곡 SCARBOROUGH
+42694 ZiT! 찾은 곡 NIKOLAI RIMSKY- KORSAKOV: Flight Of The Bumblebee
+42695 ZiT! 찾은 곡 GTA IV Theme
+42696 ZiT! 찾은 곡 RICHARD WAGNER: Ride Of The Valkyries
+42697 ZiT! 찾은 곡 ROY HAYNES: Snap Crackle
+42698 ZiT! 찾은 곡 WHITEY: Wrap It Up
+42699 ZiT! 찾은 곡 DUKE ELLINGTON: Take the 'A' Train
+42700 ZiT! 찾은 곡 !!!: Yadnus (Still Going To The Roadhouse Mix)
+42701 ZiT! 찾은 곡 BILLY COBHAM: Stratus
+42702 ZiT! 찾은 곡 RALPH MYERZ: The Teacher
+42703 ZiT! 찾은 곡 TOM SCOTT AND THE L.A. EXPRESS: Sneakin' In The Back
+42704 ZiT! 찾은 곡 QUEEN: One Vision
+42705 ZiT! 찾은 곡 DAVID AXELROD: Holy Thursday
+42706 ZiT! 찾은 곡 HEART: Straight On
+42707 ZiT! 찾은 곡 DAVID MCCALLUM: The Edge
+42708 ZiT! 찾은 곡 BLACK SABBATH: Heaven And Hell
+42709 ZiT! 찾은 곡 ALEKSANDER MALISZEWSKI: Pokusa
+42710 ZiT! 찾은 곡 JOE WALSH: Rocky Mountain Way
+42711 ZiT! 찾은 곡 RYO KAWASAKI: Raisins
+42712 ZiT! 찾은 곡 ELTON JOHN: Street Kids
+42713 ZiT! 찾은 곡 GONG: Heavy Tune
+42714 ZiT! 찾은 곡 THE BLACK CROWES: Remedy
+42715 ZiT! 찾은 곡 MARC MOULIN: Stomp
+42716 ZiT! 찾은 곡 THE SMASHING PUMPKINS: 1979
+42717 ZiT! 찾은 곡 IGGY POP: I Wanna Be Your Dog
+42718 ZiT! 찾은 곡 DAVID BOWIE: Fascination
+42719 ZiT! 찾은 곡 GENESIS: Mama
+42720 ZiT! 찾은 곡 BOB SEGER & THE SILVER BULLET BAND: Her Strut
+42721 ZiT! 찾은 곡 ZZ TOP: Thug
+42722 ZiT! 찾은 곡 WAR: Galaxy
+42723 ZiT! 찾은 곡 GODLEY & CREME: Cry
+42724 ZiT! 찾은 곡 HELLO: New York Groove
+42725 ZiT! 찾은 곡 STEVIE NICKS: Edge Of Seventeen
+42726 ZiT! 찾은 곡 THE SISTERS OF MERCY: Dominion / Mother Russia
+42727 ZiT! 찾은 곡 Q LAZZARUS: Goodbye Horses
+42728 ZiT! 찾은 곡 ELO: Evil Woman
+42729 ZiT! 찾은 곡 STEVE MARRIOTT'S SCRUBBERS: Cocaine
+42730 ZiT! 찾은 곡 THIN LIZZY: Jailbreak
+42731 ZiT! 찾은 곡 R.E.M.: Turn You Inside Out
+42732 ZiT! 찾은 곡 GOLDFRAPP: Ooh La La
+42733 ZiT! 찾은 곡 RICK JAMES: Come Into My Life
+42734 ZiT! 찾은 곡 MYSTIKAL: Shake Ya Ass
+42735 ZiT! 찾은 곡 DOLPHIN: RAP
+42736 ZiT! 찾은 곡 SERYOGA: King Ring
+42737 ZiT! 찾은 곡 OLEG KVASHA: Zelenoglazoe Taksi (club remix)
+42738 ZiT! 찾은 곡 MARAKESH: Jdat
+42739 ZiT! 찾은 곡 RANETKI: O Tebe
+42740 ZiT! 찾은 곡 RUSLANA: Wild Dances
+42741 ZiT! 찾은 곡 BASTA: Mama
+42742 ZiT! 찾은 곡 ZVERY: Kvartira
+42743 ZiT! 찾은 곡 DON OMAR: Salio El Sol
+42744 ZiT! 찾은 곡 HECTOR EL FATHER: Maldades
+42745 ZiT! 찾은 곡 TITO EL BAMBINO: Siente El Boom (Remix)
+42746 ZiT! 찾은 곡 WISIN Y YANDEL: Sexy Movimiento
+42747 ZiT! 찾은 곡 CALLE 13: Atrevete-te-te
+42748 ZiT! 찾은 곡 DADDY YANKEE: Impacto
+42749 ZiT! 찾은 곡 VOLTIO: Ponmela
+42750 ZiT! 찾은 곡 ANGEL Y KHRIZ: Ven Bailalo
+42751 ZiT! 찾은 곡 LLOYD: Get It Shawty
+42752 ZiT! 찾은 곡 NE - YO: Because Of You
+42753 ZiT! 찾은 곡 GLUKOZA: Schweine
+42754 ZiT! 찾은 곡 GRUPPA KINO: Gruppa Krovi
+42755 ZiT! 찾은 곡 LENINGRAD: Nikogo Ne Zhalko
+42756 ZiT! 찾은 곡 SPLIN: Liniya Zhizni
+42757 ZiT! 찾은 곡 GET SHAKES: Disneyland Part 1
+42758 ZiT! 찾은 곡 DELUKA: Sleep Is Impossible
+42759 ZiT! 찾은 곡 BOBBY KONDERS: Intro
+42760 ZiT! 찾은 곡 BURRO BANTON: Badder Den Dem
+42761 ZiT! 찾은 곡 CHOPPA CHOP: Set It Off
+42762 ZiT! 찾은 곡 MAVADO: Real Mckoy
+42763 ZiT! 찾은 곡 JABBA: Raise It Up
+42764 ZiT! 찾은 곡 BUNJI GARLIN: Brrrt
+42765 ZiT! 찾은 곡 RICHIE SPICE: Youths So Cold
+42766 ZiT! 찾은 곡 CHUCK FENDA: All About Da Weed
+42767 ZiT! 찾은 곡 CHEZIDEK: Call Pon Dem
+42768 ZiT! 찾은 곡 MAVADO: Last Night
+42769 ZiT! 찾은 곡 SPRAGGA BENZ: Da Order
+42770 ZiT! 찾은 곡 BOUNTY KILLER: Bullet Proof Skin
+42771 ZiT! 찾은 곡 SHAGGY: Church Heathen
+42772 ZiT! 찾은 곡 MUNGA: No Fraid A
+42773 ZiT! 찾은 곡 BUJU BANTON: Driver
+42774 ZiT! 찾은 곡 PADDED CELL: Signal Failure
+42775 ZiT! 찾은 곡 BLACK DEVIL DISCO CLUB: The Devil In Us (Dub)
+42776 ZiT! 찾은 곡 ONE + ONE : No Pressure (Deadmau5 Remix)
+42777 ZiT! 찾은 곡 ALEX GOPHER: Brain Leech (Bugged Mind Remix)
+42778 ZiT! 찾은 곡 K.I.M.: B.T.T.T.T.R.Y. (Bag Raiders Remix)
+42779 ZiT! 찾은 곡 SIMIAN MOBILE DISCO: Tits & Acid
+42780 ZiT! 찾은 곡 NITZER EBB: Let Your Body Learn
+42781 ZiT! 찾은 곡 KAVINSKY: Testarossa (Sebastian Remix)
+42782 ZiT! 찾은 곡 CHRIS LAKE VS DEADMAU5 : I Thought Inside Out (Original Mix)
+42783 ZiT! 찾은 곡 BOYS NOIZE: & Down
+42784 ZiT! 찾은 곡 JUSTICE: Waters Of Nazareth
+42785 ZiT! 찾은 곡 KILLING JOKE: Turn To Red
+42786 ZiT! 찾은 곡 PLAYGROUP: Make It Happen (Instrumental)
+42787 ZiT! 찾은 곡 LIQUID LIQUID: Optimo
+42788 ZiT! 찾은 곡 BOB MARLEY & THE WAILERS: Satisfy My Soul
+42789 ZiT! 찾은 곡 GREENSKEEPERS: Vagabond
+42790 ZiT! 찾은 곡 JULIETTE AND THE LICKS: Inside The Cage (David Gilmour Girls Remix)
+42791 ZiT! 찾은 곡 MAINO: Get Away Driver
+42792 ZiT! 찾은 곡 RED CAFE: Stick'm
+42793 ZiT! 찾은 곡 TRU LIFE: Wet 'em Up
+42794 ZiT! 찾은 곡 JOHNNY POLYGON: Price On Your Head
+42795 ZiT! 찾은 곡 GROUP HOME : Supa Star
+42796 ZiT! 찾은 곡 BRAND NUBIAN: All For One
+42797 ZiT! 찾은 곡 SPECIAL ED: I Got It Made
+42798 ZiT! 찾은 곡 JERU THE DAMAJA: D. Original
+42799 ZiT! 찾은 곡 MARLEY MARL FEAT CRAIG G: Droppin' Science
+42800 ZiT! 찾은 곡 MC LYTE: Cha Cha Cha
+42801 ZiT! 찾은 곡 AUDIO 2 : Top Billin'
+42802 ZiT! 찾은 곡 STETASONIC : Go Stetsa
+42803 ZiT! 찾은 곡 T LA ROCK & JAZZY JAY : It's Yours
+42804 ZiT! 찾은 곡 GANG STARR: Who's Gonna Take The Weight?

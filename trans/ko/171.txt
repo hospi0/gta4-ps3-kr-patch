@@ -1,0 +1,133 @@
+56007 ~y~부두~s~로 가세요.
+56008 물건을 싣는 동안 지키세요.
+56009 적 갱단이 물건을 훔치려고 합니다. ~n~~r~놈들~s~을 처치하세요.
+56010 ~b~물건~s~에서 멀어지고 있습니다.
+56011 ~b~물건~s~을 창고까지 호위하세요.
+56012 갱단원들이 부두 아래쪽에 있습니다. ~n~~r~놈들~s~을 처치하세요.
+56013 ~y~부두~s~ 아래쪽을 지키세요.
+56014 ~y~선착장~s~ 위로 돌아가세요.
+56015 계단을 따라 밀고 올라가!
+56016 젠장! 루이스! 우릴 공격하고 있어.
+56017 이 위야, 더 있어.
+56018 얘들아, 서둘러서 차에 싣는 게 좋을걸.
+56019 보트들을 확인해.
+56020 루이스랑 난 부두로 내려갈게.~n~ 넌 위에 있어 아르만도.
+56021 ~b~엔리케~s~를 따라 부두로 내려가세요.
+56022 부두로 돌아가 ~r~갱단~s~에게서 물건을 지키세요.
+56023 ~b~아르만도~s~를 두고 왔습니다. 돌아가서 데려오세요.
+56024 ~b~엔리케~s~를 두고 왔습니다. 돌아가서 데려오세요.
+56025 ~b~아르만도~s~와 ~b~엔리케~s~를 두고 왔습니다.~n~돌아가서 데려오세요.
+56026 ~b~친구들~s~이 탈 때까지 기다리세요.
+56027 이 물건은 우리 거야 이 씨발 놈들아.
+56028 좌석이 3개 이상인 차가 필요합니다.
+56029 ~b~엔리케~s~에게 돌아가세요.
+56030 ~y~부두~s~로 돌아가세요.
+56031 안녕.
+56032 ~b~SUV~s~에 다시 타세요.
+56033 ~y~차고~s~에 주차하세요.
+56034 아르만도, 엔리케와 함께 ~b~차~s~에 타세요.
+56035 ~b~SUV~s~로 돌아가세요.
+56036 ~r~아르만도가 죽었습니다.
+56037 ~r~엔리케가 죽었습니다.
+56038 ~r~SUV 한 대가 파괴됐습니다.
+56039 ~r~물건을 놓쳤습니다.
+56040 ~r~물건을 지키지 않고 떠났습니다.
+56041 ~r~보트들을 부쉈습니다.
+56042 ~r~물건을 너무 많이 망가뜨렸습니다.
+56043 ~r~경찰이 거래를 덮치려고 합니다.
+56044 ~r~아르만도와 엔리케를 돕던 사람을 죽였습니다.
+56045 ~r~아르만도와 엔리케를 버리고 떠났습니다.
+56046 ~r~아르만도를 버리고 떠났습니다.
+56047 ~r~엔리케를 버리고 떠났습니다.
+56048 ~s~~b~차~s~에 다시 타세요.~s~
+56049 표적까지 거리: ~1~.~1~m. 점수: ~1~
+56050 얻은 점수: ~1~
+56051 표적 가까이에 공을 쳐서 점수를 얻으세요.
+56052 공이 표적에 가까울수록 점수가 높습니다. 표적을 바로 맞히면 보너스 점수를 얻습니다.
+56053 ~PAD_LSTICK_ALL~: 치는 위치 바꾸기~n~~PAD_A~: 백스윙 시작~n~내려오는 힘 게이지가 검은 표시에 닿을 때 ~PAD_A~ 버튼을 누르면 공을 칩니다. ~n~~INPUT_PICKUP~: 나가기
+56054 ~PAD_A~ 버튼을 눌러 공을 치세요.
+56055 ~INPUT_ATTACK~ 길게: 카메라로 표적 비추기~n~~PAD_RSTICK_LEFTRIGHT~: 카메라 돌리기
+56056 ~PAD_LSTICK_ALL~: 치는 위치 바꾸기~n~~PAD_RSTICK_DOWN~: 스윙 시작~n~~PAD_RSTICK_UP~: 공 치기~n~~INPUT_PICKUP~: 나가기
+56057 ~PAD_RSTICK_UP~ 조작으로 공을 치세요.
+56058 더 정확하게 치려면 검은 선에 맞춰 치고 ~PAD_RSTICK_ALL~ 똑바로 움직이세요. ~n~~INPUT_ATTACK~ 길게: 카메라 확대~n~~PAD_RSTICK_LEFTRIGHT~: 카메라 돌리기
+56059 이겼습니다. 내 점수: ~1~. 상대 점수: ~1~.
+56060 졌습니다. 내 점수: ~1~. 상대 점수: ~1~.
+56061 비겼습니다. 내 점수: ~1~. 상대 점수: ~1~.
+56062 표적까지 거리: ~1~.~1~m. 점수: ~1~. 보너스 점수: 5
+56063 상대 총점: ~1~
+56064 남은 공: ~1~
+56065 내 총점: ~1~
+56066 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 $1000
+56067 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기 $8000
+56068 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기 탄약 1발 $1000
+56069 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~유탄 발사기 $8000
+56070 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~44구경 권총 $640
+56071 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~황금 SMG $5000
+56072 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~고급 저격소총 $4750
+56073 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~점착 폭탄 $800
+56074 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 SMG $6725
+56075 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 $1250
+56076 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~고급 기관총 $7550
+56077 이 칸에는 이미 무기가 있습니다.~n~~INPUT_FRONTEND_ACCEPT~: 지금 무기와 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~낙하산 $100
+56078 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 기관총 탄약을 ~1~발 샀습니다.
+56079 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~황금 SMG 탄약 30발 $60
+56080 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 기관총 $7550
+56081 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 일반탄 구매~n~~INPUT_FRONTEND_CANCEL~: 폭발탄 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 일반탄 20발 $80, 폭발탄 20발 $160
+56082 지금 든 일반탄을 폭발탄으로 바꿉니다.~n~~INPUT_FRONTEND_ACCEPT~: 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~폭발탄 $160
+56083 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 기관총을 샀습니다.
+56084 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~r~낙하산을 이미 갖고 있습니다.
+56085 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~점착 폭탄을 샀습니다.
+56086 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 SMG 탄약을 ~1~발 샀습니다.
+56087 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~44구경 권총 $640
+56088 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~44구경 권총 탄약 8발 $50
+56089 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 저격소총 탄약을 ~1~발 샀습니다.
+56090 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 저격소총 탄약 10발 $200
+56091 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~황금 SMG $5000
+56092 지금 든 폭발탄을 일반탄으로 바꿉니다.~n~~INPUT_FRONTEND_ACCEPT~: 교체~n~~INPUT_FRONTEND_CANCEL~: 돌아가기~n~~INPUT_PICKUP~: 나가기~n~~g~일반탄 $80
+56093 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~r~현금이 부족합니다.
+56094 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~황금 SMG를 샀습니다.
+56095 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 탄약 20발 $80
+56096 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~점착 폭탄 1개 $800
+56097 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 일반탄을 ~1~발 샀습니다.
+56098 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 저격소총 $4750
+56099 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~점착 폭탄 $800
+56100 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~낙하산을 샀습니다.
+56101 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~낙하산 $100
+56102 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~황금 SMG 탄약을 ~1~발 샀습니다.
+56103 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 SMG $6725
+56104 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 SMG 탄약 50발 $150
+56105 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~44구경 권총 탄약을 ~1~발 샀습니다.
+56106 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~돌격 SMG를 샀습니다.
+56107 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~낙하산 ~1~개를 샀습니다.
+56108 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~점착 폭탄 ~1~개를 샀습니다.
+56109 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_CANCEL~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 폭발탄을 ~1~발 샀습니다.
+56110 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총을 샀습니다.
+56111 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~44구경 권총을 샀습니다.
+56112 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~자동 산탄총 $1250
+56113 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 기관총 탄약 200발 $400
+56114 ~PAD_LSTICK_ALL~: 무기 고르기~n~~INPUT_FRONTEND_ACCEPT~: 구매~n~~INPUT_PICKUP~: 나가기~n~~g~고급 저격소총을 샀습니다.
+56115 자리: 모션 캡처 컷신~n~게이 토니의 아파트.~n~루이스가 토니와 강도 사건 이야기를 함.
+56116 동아프리카 해안에서 험볼트강 기슭까지, 해적은 21세기 통근자들의 가장 큰 위협이 되었다. 지난 몇 달 동안 가장 대담했던 절도 사건 중 하나로, 해적 무리가 브로커에서 지하철 한 량을 훔쳤다. 목격자들은 "거무스름한" 남자가 열차 지붕을 기어가 연결을 풀었고, 곧 스카이리프트가 열차를 공중으로 끌어 올렸다고 전했다. 당국은 열차와 스카이리프트가 건물 뒤로 사라지면서 놓쳤다.
+56117 아직 몸값 요구는 없었지만, 시장은 이 사건이 최근 전 세계에서 벌어진 해적 행위와 같은 종류일 것으로 본다. 올해 북해에서 석유 시추 시설이 도난당하고 싱가포르에서 고층 빌딩이 통째로 사라진 가운데, 이제 해적의 위협에서 안전한 곳은 어디에도 없다는 말이 나온다.
+56118 거센 정치적 압박을 받던 로턴 대통령이 어제 즉시 행동에 나서겠다는 큰 약속을 했다. 좋은 언론 보도에만 신경 쓰는 겉만 번지르르한 인물이라는 최근의 비판에 강하게 맞서, 로턴 대통령은 즉각적인 결과를 약속하는 열정적인 연설을 했다.
+56119 대통령은 정부 조치에 총력을 기울여 모든 것을 빨리 정상으로 되돌리도록, 웹사이트와 블리터 페이지를 갖춘 대책 위원회를 만들 예정이다. 로턴 대통령은 인자하면서도 강인해 보였고, 계속해서 나라를 더 좋게 만들고, 세금을 줄이고, 외국인을 벌하고, 거의 모든 분야의 정부 지출을 늘리되, 한 눈으로는 지금의 미국을, 다른 눈으로는 미래의 미국을 보며 분별 있게 하겠다고 약속했다. 연설은 기립 박수를 받았다. 우리는 사주가 억지로 싣게 한 이 홍보 기사를 계속 이어 가겠다.
+56120 대통령, 대책 위원회 구성
+56121 T. J. 배리
+56122 지하철 한 량 도난
+56123 편집증 시대에 목소리 내는 시민들
+56124 꽥꽥거리는 만만한 표적
+56125 철로 위의 해적들
+56126 당국, 몸값 요구 기다려
+56127 공포 피로증
+56128 시민들은 벌벌 떨라는 소리에 점점 지쳐 가고 있다. "정말 진이 빠져요." 브로커 주민 하밀 하자즈(34)가 말했다. "심장 마비 한 번에 뇌졸중이 세 번 왔어요. 더는 못 견디겠어요." 최근의 공격에도 많은 이들이 이른바 더 안전한 사회에 따르는 혼잡과 불편, 자유의 상실을 겪느니 차라리 운에 맡기겠다고 말한다.
+56129 매일 밤 도심으로 몰려드는 외곽 주민들을 미워할 이유가 알곤퀸 주민들에게 아직 모자랐다는 듯, 이제 그들은 총에 맞을 위험까지 안기고 있다. 외곽 촌놈들의 성지로 악명 높은 댄스 클럽 바하마 마마스에서 최근 격렬한 총격전이 벌어져, 클럽 주인 빅 만자노를 비롯해 여러 명이 숨졌다.
+56130 만자노는 리버티 시티와 라스 벤투라스의 조직범죄와 연관된 혐의로 FIB의 수사를 받고 있었다. 앤첼로티 범죄 조직원들과 다투고 있었다는 말도 있다. 당국은 이를 집단 총격의 동기로 보고 수사 중이다. 한편 알곤퀸 주민 단체는 외곽 촌놈들을 막기 위해 다리를 다시 막아 달라고 시빅 시터델에 청원하고 있다.
+56131 외곽 촌놈들, 난폭해지다
+56132 아이고 마마!
+56133 폭도의 지배
+56134 시청률에 매달리는 스타의 몸부림
+56135 지하철에서 mp3 플레이어를 들으며 에어 기타를 치던 남자가 그만두기를 거부하자 화난 폭도들에게 살해당했다. 모두를 짜증 나게 하지 말라는 거듭된 부탁 끝에 폭도들이 덤벼들어 남자를 갈기갈기 찢었다. 주민과 관광객이 함께 남자를 조각내 피투성이 잔해를 객차 여기저기에 흩뿌리는 동안 행인들은 환호했다. 목격자들은 수녀 셋, 교사 둘, 여섯 아이의 엄마 하나가 낀 것으로 보이는 폭도들 사이에 즐겁고 축제 같은 분위기가 감돌았다고 전했다. 경찰은 피해자의 상태가 워낙 심해 신원을 확인하지 못했으며 제보를 기다리고 있다.
+56136 알곤퀸 유흥업소에서 마피아 총격전
+56137 얼굴에 하위처 한 방
+56138 품위가 조금이라도 남은 유명인이 있기는 할까? 또 한 명의 한물간 중년이 스스로 망신당하기로 했다. 최근 시작한 잭 하위처의 리얼리티 쇼는 시청률 참사를 맞았고, 작가와 제작진은 계획에 없던 극적인 일을 만들어 내느라 허둥대고 있다. 하위처와 호 치가 다시 만나, 콤비를 깨뜨린 성적 접근을 하위처가 사과하고 무너져 우는 장면을 준비 중이라는 소문이 무성하다. 절박하지만 통할지도 모르겠다.
+56139 에어 기타 사나이 난자당해 지하철 충격
