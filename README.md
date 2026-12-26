@@ -1,19 +1,31 @@
-# GTA IV 컴플리트 에디션 (PS3 일본판 BLJM60346) 한글 패치
+# GTA IV 컴플리트 에디션 (PS3 일본판 BLJM60346 · 북미판 BLUS30682) 한글 패치
 
-Grand Theft Auto IV 본편과 Episodes from Liberty City(The Lost and Damned · The Ballad of Gay Tony)의 글 전체를 한국어로 바꾸는 패치입니다. 북미판 영어 원문을 바탕으로 새로 번역했습니다. 배포 묶음은 릴리즈에 있습니다.
+Grand Theft Auto IV 본편과 Episodes from Liberty City(The Lost and Damned · The Ballad of Gay Tony)의 글 전체를 한국어로 바꾸는 패치입니다. 북미판 영어 원문을 바탕으로 새로 번역했습니다. 배포 묶음은 릴리즈에 있습니다. 갖고 있는 판에 맞는 것을 받으세요.
 
-## 방식
+- 일본판(BLJM60346): 릴리즈 `v0.9`
+- 북미판(BLUS30682): 릴리즈 `usa-v0.9`
+
+## 방식 (일본판)
 
 - 글: 일본어 자리(`japanese.gxt`)에 한글을 넣습니다. 임무 대사·메뉴·이메일·웹·경찰 데이터베이스까지 56,724줄입니다.
 - 글자: 일본판 글꼴 그림의 가나·한자 칸(160번부터)을 한글(Noto Sans KR)로 다시 그립니다. 글자표는 원본 그대로입니다. 영문 전용 글꼴로 찍는 일시정지 메뉴 제목과 제작진 명단은 일본판 값을 그대로 둡니다. 임무·차량·경주·방송 이름 등 일본판이 영어로 둔 화면 문구도 영어로 둡니다.
 - 시작 화면: `EBOOT.BIN` 안 안내문 그림 두 장의 글자 칸만 다시 그립니다. 서명이 맞지 않게 되므로 RPCS3 에서만 씁니다(적용할 때 고릅니다).
 - 바꾸는 파일: rpf 6개, `update` 폴더의 GXT 3개, `EBOOT.BIN`(RPCS3 를 골랐을 때)
 
+## 방식 (북미판)
+
+- 번역은 일본판과 같습니다. 북미판에만 있는 글을 더 옮겼습니다.
+- 글: 영어 자리(`american.gxt`)에 한글을 넣습니다. 북미판은 글자를 1바이트로 다루므로 한글 한 자를 두 바이트로 적고, `COMP.BIN` 에 두 바이트 글자를 읽고 그리는 코드를 넣었습니다(`us_exe.py`).
+- 지도의 지명을 대문자로 바꾸는 함수가 한글 바이트까지 바꾸지 않게 했습니다.
+- 실행 파일은 고친 구역만 다시 암호화하고 해시와 서명을 새로 만듭니다(`us_self.py`).
+- 바꾸는 파일: rpf 6개, `update` 폴더의 GXT 2개, `COMP.BIN`, `EBOOT.BIN`
+- ISO: 커진 파일 뒤를 조금씩 밀고 업데이트 파일의 빈 채움을 줄여 크기를 그대로 둡니다(`us_iso.py`).
+
 ## 폴더
 
 - `trans/` — 번역(`ko/`, 번호와 한글)·번역 기준(`STYLE.md`)·번호표 밖 문구(`extra.tsv`)
 - `data/` — 글자표(`charmap_v09.tsv`, 첫 배포로 고정)
-- `tools/` — 글(`text2.py`)·글꼴(`font2.py`)·시작 화면 그림(`launcher.py`)·조립과 검산(`build2.py`)·배포(`dist2.py`)
+- `tools/` — 글(`text2.py`)·글꼴(`font2.py`)·시작 화면 그림(`launcher.py`)·조립과 검산(`build2.py`)·배포(`dist2.py`). `us_` 로 시작하는 것은 북미판용입니다.
 - `docs/` — 조사·작업 기록
 
 원본 게임 데이터와 영어 원문(`trans/units.tsv`), rpf 목차 키(`data/rpf_key.hex`)는 들어 있지 않아, 이 저장소만으로는 조립되지 않습니다.

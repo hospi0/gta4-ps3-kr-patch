@@ -191,14 +191,18 @@ def replace(path, out, news, already=()):
             blob = data + bytes(old - len(data)) if len(data) < old else data
             new_s2 = s2
             new_size = old if len(data) <= old else len(data)
+        ver = off & 0x7FF if kind == 'rsc' else 0    # ★리소스의 위치 칸 = 시작 자리 | 종류 번호(.ctd 7). 읽는 자리도 그만큼 뒤라 앞 7바이트(RSC 머리)가 빠져 보인다
         if len(blob) <= old:
             d[off:off + len(blob)] = blob
             no = off
         else:
             tail = (tail + 2047) // 2048 * 2048
             d.extend(b'\x00' * (tail - len(d)))
+            if kind == 'rsc':                    # 옮길 때는 머리와 종류 번호까지 같이 — 빠뜨리면 게임이 읽지 않는다(북미판 본편 크래시)
+                hd = bytes(d[off - ver:off]); assert ver == 7 and hd[:5] == b'RSC\x05\x07', (want, ver, hd)
+                blob = hd + blob; new_size = len(blob)
             d.extend(blob)
-            no = tail
+            no = tail | ver
             tail = len(d)
         ents[i][1], ents[i][2], ents[i][3] = new_size, no, new_s2
         log.append((key, kind, old, len(blob), off, no))
